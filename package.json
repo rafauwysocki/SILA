@@ -1,21 +1,17 @@
 {
   "name": "sila",
   "version": "1.0.0",
-  "description": "SILA \u2014 Rhythm of Power",
-  "main": "index.js",
-  "scripts": {
-    "build": "node build.mjs"
-  },
-  "keywords": [],
-  "author": "",
+  "private": true,
   "type": "module",
+  "description": "SILA — Rhythm of Power. Mobile HTML training app.",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
   "dependencies": {
-    "@netlify/database": "2.0.4",
-    "@netlify/functions": "7.0.0",
-    "@netlify/identity": "2.0.1"
+    "firebase": "13.5.0"
   },
   "devDependencies": {
     "esbuild": "0.28.2"
-  },
-  "private": true
+  }
 }
